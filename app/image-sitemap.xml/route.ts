@@ -1,12 +1,6 @@
 import { projects } from "@/lib/resume";
 import { siteUrl } from "@/lib/metadata";
 
-const SCREENSHOT_SLUGS = new Set([
-  "nice2stay",
-  "staywithlumina",
-  "hotel-weekend",
-]);
-
 function escapeXml(value: string) {
   return value
     .replace(/&/g, "&amp;")
@@ -22,24 +16,23 @@ export async function GET() {
   entries.push(`  <url>
     <loc>${siteUrl}/</loc>
     <image:image>
-      <image:loc>${siteUrl}/images/projects/arqam-tahir-portfolio.png</image:loc>
+      <image:loc>${siteUrl}/opengraph-image</image:loc>
       <image:title>${escapeXml(
-        "Arqam Tahir - Senior Software Engineer portfolio"
+        "Irfan Nazeer - Senior DevSecOps Engineer"
       )}</image:title>
       <image:caption>${escapeXml(
-        "Portfolio of Arqam Tahir, a Next.js and React specialist building high-performance web applications."
+        "Portfolio of Irfan Nazeer, a Senior DevSecOps Engineer securing CI/CD pipelines and architecting resilient multi-cloud infrastructure."
       )}</image:caption>
     </image:image>
   </url>`);
 
   for (const project of projects) {
-    if (!SCREENSHOT_SLUGS.has(project.slug)) continue;
     entries.push(`  <url>
     <loc>${siteUrl}/projects/${project.slug}</loc>
     <image:image>
-      <image:loc>${siteUrl}/images/projects/${project.slug}.png</image:loc>
+      <image:loc>${siteUrl}/projects/${project.slug}/opengraph-image</image:loc>
       <image:title>${escapeXml(
-        `${project.name} - built by Arqam Tahir`
+        `${project.name} - by Irfan Nazeer`
       )}</image:title>
       <image:caption>${escapeXml(
         `${project.name}: ${project.tagline}`

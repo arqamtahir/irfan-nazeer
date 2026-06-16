@@ -5,7 +5,7 @@ import { siteUrl } from "@/lib/metadata";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
-  const routes = ["", "/about", "/projects", "/blog", "/playground", "/contact"].map(
+  const routes = ["", "/about", "/projects", "/blog", "/contact"].map(
     (path) => ({
       url: `${siteUrl}${path}`,
       lastModified: now,

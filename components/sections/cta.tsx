@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/motion";
@@ -23,22 +24,22 @@ export function Cta() {
                 {profile.remote}
               </span>
               <h2 className="mt-6 text-balance text-4xl font-semibold tracking-tight text-background md:text-5xl">
-                Let&apos;s build something exceptional.
+                Let&apos;s secure and scale your systems.
               </h2>
               <p className="mx-auto mt-5 max-w-lg text-base leading-relaxed text-background/70 md:text-lg">
-                Have a product to ship, a platform to rescue, or a role to fill? I&apos;d
-                love to hear about it.
+                Pipelines to harden, infrastructure to automate, clusters to
+                secure, or a DevSecOps role to fill? I&apos;d love to hear about it.
               </p>
               <div className="mt-9 flex flex-wrap justify-center gap-3">
                 <Button href="/contact" size="lg">
                   Start a Conversation <ArrowRight className="h-4 w-4" />
                 </Button>
-                <a
+                <Link
                   href="/projects"
                   className="inline-flex h-12 items-center justify-center rounded-full border border-background/25 px-7 text-[0.95rem] font-medium text-background transition-colors hover:bg-background/10"
                 >
                   View My Work
-                </a>
+                </Link>
               </div>
             </div>
           </div>

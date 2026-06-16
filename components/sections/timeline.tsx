@@ -30,11 +30,12 @@ export function Timeline() {
             Career
           </span>
           <h2 className="mt-5 text-3xl font-semibold tracking-tight text-foreground md:text-4xl">
-            Five years of shipping production software.
+            Six years securing and scaling production systems.
           </h2>
           <p className="mt-4 max-w-sm text-base leading-relaxed text-muted">
-            A track record across travel-tech, hospitality, and SaaS - consistently
-            focused on performance, scale, and measurable business outcomes.
+            A track record across DevOps, cloud architecture, and security -
+            consistently focused on automation, resilience, and measurable
+            outcomes.
           </p>
 
           <div className="mt-8 hidden items-center gap-4 lg:flex">
@@ -44,7 +45,7 @@ export function Timeline() {
                 style={{ scaleX: reduce ? 1 : progress, transformOrigin: "left" }}
               />
             </div>
-            <span className="text-xs text-subtle">Now → 2021</span>
+            <span className="text-xs text-subtle">Now → 2020</span>
           </div>
         </div>
 
@@ -63,7 +64,7 @@ export function Timeline() {
           <div className="flex flex-col gap-10">
             {experience.map((job, i) => (
               <motion.article
-                key={job.company}
+                key={`${job.company}-${job.period}`}
                 initial={reduce ? false : { opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-80px" }}

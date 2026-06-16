@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { Reveal } from "@/components/motion";
@@ -16,12 +15,12 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = pageMetadata({
   title: "About",
   description:
-    "Arqam Tahir - a full stack engineer building Next.js and React products where performance is the experience. Working style, philosophy, and remote work.",
+    "Irfan Nazeer - a DevSecOps engineer who builds security into the SDLC, automates infrastructure, and architects resilient multi-cloud systems. Philosophy, working style, and journey.",
   keywords: [
-    "full stack engineer",
-    "Next.js",
-    "React",
-    "frontend architecture",
+    "DevSecOps engineer",
+    "cloud architect",
+    "Kubernetes",
+    "CI/CD security",
     "remote",
   ],
   path: "/about",
@@ -41,15 +40,15 @@ export default function AboutPage() {
             {profile.titles[0]} · {profile.experienceYears} years
           </p>
           <h1 className="mt-6 text-balance text-4xl font-semibold leading-[1.08] tracking-tight text-foreground sm:text-5xl md:text-6xl">
-            I build web products where{" "}
-            <span className="text-accent">performance is the experience</span>{" "}
-            - not an afterthought.
+            I build systems where{" "}
+            <span className="text-accent">security is built in</span>{" "}
+            - not bolted on.
           </h1>
           <p className="mt-7 max-w-xl text-lg leading-relaxed text-muted">
-            I&apos;m Arqam - a senior engineer specializing in high-performance,
-            SEO-first web applications across travel-tech, hospitality, and SaaS.
-            I care about the boring parts that users feel: speed, reliability,
-            reach, and interfaces that get out of the way.
+            I&apos;m Irfan - a senior DevSecOps engineer specializing in security
+            automation, multi-cloud architecture, and Kubernetes. I care about the
+            things teams feel: fast, safe deployments, resilient infrastructure,
+            and the kind of automation that makes the secure path the easy path.
           </p>
 
           {/* Primary actions */}
@@ -70,9 +69,9 @@ export default function AboutPage() {
 
           <Reveal delay={0.18}>
             <dl className="mt-10 grid max-w-xl grid-cols-2 gap-x-8 gap-y-6 sm:grid-cols-3">
-              <Fact label="Currently" value="Senior SWE @ Nice2Stay" />
+              <Fact label="Currently" value="Senior DevSecOps @ Verdant Soft" />
               <Fact label="Based in" value={profile.location} />
-              <Fact label="Recent result" value="100/100 Lighthouse SEO" />
+              <Fact label="Recent result" value="40% fewer vulnerabilities" />
             </dl>
           </Reveal>
         </div>
@@ -88,22 +87,22 @@ export default function AboutPage() {
           </Reveal>
           <Reveal delay={0.08} className="flex flex-col gap-5 text-lg leading-relaxed text-muted">
             <p>
-              I started in a consultancy, shipping frontends across a stream of
-              client projects. That breadth taught me to learn a domain fast and to
-              respect a deadline - but it left me wanting to own outcomes, not just
-              tickets.
+              I started in cloud infrastructure - managing AWS services, writing
+              automation scripts, and tightening IAM access. That grounding taught me
+              that reliability and security aren&apos;t features you add later; they&apos;re
+              decisions you make in the foundation.
             </p>
             <p>
-              So I moved toward product engineering: first building a vacation-rental
-              platform end-to-end, then modernizing a legacy travel product, then
-              leading a full frontend revamp as a senior engineer. The throughline was
-              always the same - make it fast, make it findable, make it feel
-              considered.
+              From there I moved deeper into DevOps and then DevSecOps: containerizing
+              workloads on Kubernetes, hardening access with RBAC, building monitoring
+              and incident response, and finally embedding security automation into
+              CI/CD across multi-cloud environments. The throughline never changed -
+              ship faster by making the secure, automated path the default one.
             </p>
             <p className="text-foreground">
-              Frontend became my center of gravity because it&apos;s where engineering
-              meets the person actually using the thing. Performance, UX, SEO, and
-              systems-thinking stopped being separate concerns and became one craft.
+              DevSecOps became my center of gravity because it sits where development,
+              operations, and security meet. Automation, cloud architecture, and
+              security stopped being separate concerns and became one craft.
             </p>
           </Reveal>
         </div>
@@ -123,29 +122,39 @@ export default function AboutPage() {
                   The person behind the work
                 </p>
                 <blockquote className="mt-6 max-w-xl text-balance text-2xl font-medium leading-snug tracking-tight text-foreground md:text-3xl">
-                  “The best engineering is invisible. Users don&apos;t notice the
-                  architecture - they notice that the product just{" "}
-                  <span className="text-accent">feels right</span>.”
+                  “The best security is invisible. Teams don&apos;t notice the
+                  pipeline guardrails - they notice that shipping just{" "}
+                  <span className="text-accent">stays fast and safe</span>.”
                 </blockquote>
                 <figcaption className="mt-6 text-sm font-medium text-muted">
                   {profile.name} · {profile.titles[0]}
                 </figcaption>
               </figure>
 
-              {/* Cutout portrait - grayscale, fades into the panel on the left edge */}
-              <div className="relative h-80 w-full self-end md:h-[30rem]">
+              {/* Abstract terminal panel in place of a portrait */}
+              <div className="relative h-72 w-full self-stretch p-7 md:h-auto md:py-16 md:pr-14">
                 <div
                   aria-hidden
                   className="pointer-events-none absolute inset-x-10 bottom-8 top-12 rounded-full bg-accent/10 blur-3xl"
                 />
-                <div className="relative h-full w-full md:[mask-image:linear-gradient(to_right,transparent,rgba(0,0,0,0.6)_18%,#000_42%)] md:[-webkit-mask-image:linear-gradient(to_right,transparent,rgba(0,0,0,0.6)_18%,#000_42%)]">
-                  <Image
-                    src="/images/arqam-tahir-cutout.png"
-                    alt="Arqam Tahir - Senior Software Engineer, available for remote work"
-                    fill
-                    sizes="(max-width: 768px) 90vw, 45vw"
-                    className="object-cover object-top grayscale"
-                  />
+                <div className="relative h-full overflow-hidden rounded-2xl border border-border bg-background/70 font-mono text-[13px] leading-relaxed shadow-soft backdrop-blur">
+                  <div className="flex items-center gap-1.5 border-b border-border px-4 py-3">
+                    <span className="h-2.5 w-2.5 rounded-full bg-border-strong" />
+                    <span className="h-2.5 w-2.5 rounded-full bg-border-strong" />
+                    <span className="h-2.5 w-2.5 rounded-full bg-border-strong" />
+                    <span className="ml-2 text-[11px] text-subtle">pipeline · secure-deploy</span>
+                  </div>
+                  <div className="space-y-1.5 px-4 py-4 text-muted">
+                    <div><span className="text-accent">$</span> terraform apply <span className="text-subtle"># multi-cloud</span></div>
+                    <div className="text-subtle">✓ infrastructure converged · 0 drift</div>
+                    <div><span className="text-accent">$</span> snyk test &amp;&amp; zap-scan</div>
+                    <div className="text-subtle">✓ 0 critical · 0 high vulnerabilities</div>
+                    <div><span className="text-accent">$</span> kubectl auth can-i --list</div>
+                    <div className="text-subtle">✓ RBAC least-privilege enforced</div>
+                    <div><span className="text-accent">$</span> deploy --env prod</div>
+                    <div className="text-foreground">✓ rollout complete · uptime 99.99%</div>
+                    <div className="text-accent">_</div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -233,7 +242,7 @@ export default function AboutPage() {
 
           <ol className="flex flex-col">
             {journey.map((j, i) => (
-              <Reveal key={j.company} as="li" delay={0.02 * i}>
+              <Reveal key={j.period} as="li" delay={0.02 * i}>
                 <div className="border-t border-border py-8">
                   <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                     <span className="text-xs font-medium uppercase tracking-wide text-accent">
@@ -281,12 +290,12 @@ export default function AboutPage() {
           />
           <div className="relative max-w-2xl">
             <h2 className="text-balance text-3xl font-semibold leading-tight tracking-tight text-foreground md:text-4xl">
-              Thoughtful products need strong engineering and clear communication.
+              Secure systems need strong engineering and clear communication.
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-muted">
-              If you&apos;re building something where performance, reach, and craft
-              matter - for product work, consulting, or a deeper engineering
-              conversation - I&apos;d like to hear about it.
+              If you&apos;re building something where security, reliability, and
+              automation matter - for a DevSecOps role, consulting, or a deeper
+              engineering conversation - I&apos;d like to hear about it.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-3">
               <Link

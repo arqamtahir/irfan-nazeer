@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import { profile } from "./resume";
 
 export const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://arqamtahir.com";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://irfannazeer.com";
 
 const defaultDescription =
-  "Arqam Tahir - Senior Software Engineer building high-performance, SEO-optimized web apps with React, Next.js, TypeScript, Node.js, and a focus on speed.";
+  "Irfan Nazeer - Senior DevSecOps Engineer integrating security into CI/CD, architecting resilient multi-cloud infrastructure on AWS, Azure & GCP, and hardening Kubernetes at scale.";
 
 export const baseMetadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -15,16 +15,18 @@ export const baseMetadata: Metadata = {
   },
   description: defaultDescription,
   keywords: [
-    "Arqam Tahir",
-    "Senior Software Engineer",
-    "Full Stack Developer",
-    "Next.js Developer",
-    "React Developer",
-    "TypeScript",
-    "Vue Developer",
-    "MERN Stack",
-    "SEO Engineering",
-    "Performance Optimization",
+    "Irfan Nazeer",
+    "DevSecOps Engineer",
+    "DevOps Engineer",
+    "Cloud Architect",
+    "CI/CD",
+    "Kubernetes",
+    "Terraform",
+    "Infrastructure as Code",
+    "AWS Azure GCP",
+    "Security Automation",
+    "SAST DAST",
+    "Compliance ISO 27001 SOC 2",
   ],
   authors: [{ name: profile.name, url: siteUrl }],
   creator: profile.name,

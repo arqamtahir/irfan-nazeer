@@ -6,7 +6,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = pageMetadata({
   title: "Blog",
   description:
-    "Engineering notes on Next.js performance, frontend architecture, and SEO - practical write-ups from building production web applications.",
+    "Engineering notes on DevSecOps - shifting security left, securing CI/CD pipelines, and scanning infrastructure as code. Practical write-ups from production work.",
   path: "/blog",
 });
 
@@ -26,9 +26,9 @@ export default function BlogPage() {
             Notes from the build.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">
-            Practical write-ups on performance engineering, frontend
-            architecture, and technical SEO - the decisions behind shipping
-            fast, durable web applications.
+            Practical write-ups on shifting security left, securing CI/CD
+            pipelines, and scanning infrastructure as code - the decisions behind
+            shipping fast without trading away integrity.
           </p>
         </div>
       </section>

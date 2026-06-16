@@ -13,7 +13,6 @@ import {
   PenLine,
   Sun,
   User,
-  Wand2,
 } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/ui/icons";
 import { navItems, profile } from "@/lib/resume";
@@ -23,7 +22,6 @@ const iconFor: Record<string, React.ReactNode> = {
   "/about": <User className="h-4 w-4" />,
   "/projects": <Layers className="h-4 w-4" />,
   "/blog": <PenLine className="h-4 w-4" />,
-  "/playground": <Wand2 className="h-4 w-4" />,
   "/contact": <Mail className="h-4 w-4" />,
 };
 
@@ -136,7 +134,7 @@ export function CommandMenu() {
                   className="flex cursor-pointer items-center gap-3 rounded-lg px-3 py-2.5 text-sm text-foreground data-[selected=true]:bg-surface-muted"
                 >
                   <Mail className="h-4 w-4" />
-                  <span>Email Arqam</span>
+                  <span>Email {profile.firstName}</span>
                 </Command.Item>
                 <Command.Item
                   value="github"

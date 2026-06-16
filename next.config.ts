@@ -29,8 +29,8 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/:path*",
-        has: [{ type: "host", value: "www.arqamtahir.com" }],
-        destination: "https://arqamtahir.com/:path*",
+        has: [{ type: "host", value: "www.irfannazeer.com" }],
+        destination: "https://irfannazeer.com/:path*",
         permanent: true,
       },
     ];

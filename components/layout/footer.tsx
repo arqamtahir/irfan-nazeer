@@ -32,11 +32,11 @@ export function Footer() {
               {profile.name}
             </Link>
             <p className="mt-6 max-w-md text-balance text-xl font-medium leading-snug tracking-tight text-foreground md:text-2xl">
-              Building fast, accessible web products that scale - from system
-              architecture to the final pixel.
+              Engineering security into every stage of the software lifecycle -
+              from pipeline to production.
             </p>
             <p className="mt-4 text-sm text-subtle">
-              Available for consulting, freelance, and full-time work.
+              Available for DevSecOps, cloud, and platform-engineering work.
             </p>
           </div>
 

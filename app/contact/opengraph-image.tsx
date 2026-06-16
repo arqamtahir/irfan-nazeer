@@ -7,8 +7,8 @@ export const contentType = OG_CONTENT_TYPE;
 export default function Image() {
   return renderOg({
     eyebrow: "Get in Touch",
-    title: "Let's work together",
-    subtitle: "Available for remote work, consulting, and full-time roles",
-    tags: ["Remote", "Available", "Next.js", "Full Stack"],
+    title: "Let's secure and scale your systems",
+    subtitle: "Available for DevSecOps, cloud, and platform-engineering work",
+    tags: ["Remote", "Available", "DevSecOps", "Cloud"],
   });
 }

@@ -11,11 +11,11 @@ import { JsonLd, contactPageJsonLd } from "@/lib/jsonld";
 export const metadata: Metadata = pageMetadata({
   title: "Contact",
   description:
-    "Get in touch to hire Arqam Tahir, a senior developer available for Next.js freelance, consulting, and full-time roles. Remote-ready across global time zones.",
+    "Get in touch to hire Irfan Nazeer, a senior DevSecOps engineer available for security, cloud, and platform-engineering work. Remote-ready across global time zones.",
   keywords: [
     "hire",
-    "senior developer",
-    "Next.js",
+    "DevSecOps engineer",
+    "cloud architect",
     "remote",
     "available",
   ],
@@ -45,9 +45,9 @@ export default function ContactPage() {
             Let&apos;s talk about your project.
           </h1>
           <p className="mt-5 text-lg leading-relaxed text-muted">
-            Whether you&apos;re a founder with a product to ship, a team that needs a
-            senior engineer, or a recruiter with the right role - tell me what you&apos;re
-            building and I&apos;ll reply within a couple of business days.
+            Whether you need to secure your pipelines, architect your cloud, harden
+            a cluster, or fill a DevSecOps role - tell me what you&apos;re building and
+            I&apos;ll reply within a couple of business days.
           </p>
         </div>
 
@@ -107,8 +107,8 @@ export default function ContactPage() {
               </div>
               <dl className="mt-5 flex flex-col gap-3 text-sm">
                 <Detail icon={<MapPin className="h-4 w-4 text-subtle" />} label="Based in" value={profile.location} />
-                <Detail icon={<MapPin className="h-4 w-4 text-subtle" />} label="Open to" value={profile.relocation.replace("Open to relocation - ", "")} />
-                <Detail icon={<Clock className="h-4 w-4 text-subtle" />} label="Time zones" value="EST · CET · GST · PKT" />
+                <Detail icon={<MapPin className="h-4 w-4 text-subtle" />} label="Open to" value="Global" />
+                <Detail icon={<Clock className="h-4 w-4 text-subtle" />} label="Time zones" value="Flexible - global overlap" />
               </dl>
             </div>
           </Reveal>

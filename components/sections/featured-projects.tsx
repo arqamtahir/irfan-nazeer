@@ -27,8 +27,8 @@ export function FeaturedProjects() {
               Case studies, not screenshots.
             </h2>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">
-              Three production platforms - the challenge, the engineering decisions,
-              and the results that followed.
+              Real DevSecOps engagements - the challenge, the engineering
+              decisions, and the measurable results that followed.
             </p>
           </Reveal>
           <Link
@@ -158,7 +158,7 @@ function ProjectVisual({
         <span className="h-2.5 w-2.5 rounded-full bg-border-strong" />
         <span className="h-2.5 w-2.5 rounded-full bg-border-strong" />
         <span className="ml-3 truncate rounded-md border border-border bg-background/60 px-2 py-0.5 font-mono text-[10px] text-subtle">
-          {name.toLowerCase().replace(/\s/g, "")}.com
+          $ {name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}
         </span>
       </div>
 

@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowRight, Download, Gauge, Globe, Server, Sparkles } from "lucide-react";
+import { ArrowRight, Download, ShieldCheck, Cloud, GitBranch, Lock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Counter } from "@/components/motion";
 import { profile, techEcosystem } from "@/lib/resume";
@@ -44,9 +44,9 @@ export function Hero() {
           <h1
             className="mt-6 text-balance text-5xl font-semibold leading-[1.04] tracking-tight text-foreground md:text-6xl lg:text-[4.1rem]"
           >
-            Building high-performance web apps that{" "}
+            Security engineered into everything you{" "}
             <span className="relative whitespace-nowrap text-accent">
-              scale
+              ship
               <svg
                 aria-hidden
                 viewBox="0 0 200 12"
@@ -102,7 +102,7 @@ export function Hero() {
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
               <span>{profile.experienceYears} years experience</span>
               <span className="hidden h-1 w-1 rounded-full bg-border-strong sm:block" />
-              <span>MERN / MEAN specialist</span>
+              <span>DevSecOps &amp; Cloud</span>
               <span className="hidden h-1 w-1 rounded-full bg-border-strong sm:block" />
               <span>{profile.relocation.replace("Open to relocation - ", "")}</span>
             </div>
@@ -141,32 +141,32 @@ function HeroPanel({ reduce }: { reduce: boolean }) {
           className="group relative col-span-1 row-span-2 flex flex-col justify-between overflow-hidden rounded-2xl border border-border bg-surface/70 p-5 backdrop-blur-sm transition-colors hover:border-border-strong"
         >
           <div className="relative flex items-center gap-2 text-xs font-medium text-muted">
-            <Gauge className="h-4 w-4 text-accent" /> Lighthouse SEO
+            <ShieldCheck className="h-4 w-4 text-accent" /> Production uptime
           </div>
           <div className="relative my-2 flex items-center justify-center">
             <Gauge100 reduce={reduce} />
           </div>
           <p className="relative text-xs leading-relaxed text-subtle">
-            Perfect score on a production hospitality platform.
+            Sustained on hardened Kubernetes (EKS) workloads.
           </p>
         </motion.div>
 
-        {/* LCP */}
+        {/* Vulnerabilities */}
         <Stat
           {...card(0.36)}
-          label="Largest Contentful Paint"
-          value={<><span className="text-2xl text-subtle">&lt;</span><Counter to={3} />s</>}
-          hint="SSR · caching · image strategy"
-          icon={<Sparkles className="h-4 w-4 text-accent" />}
+          label="Fewer vulnerabilities"
+          value={<>-<Counter to={40} />%</>}
+          hint="SAST · DAST · policy gates"
+          icon={<Lock className="h-4 w-4 text-accent" />}
         />
 
-        {/* Uptime */}
+        {/* Deploy speed */}
         <Stat
           {...card(0.44)}
-          label="Booking-flow uptime"
-          value={<><Counter to={99} />%+</>}
-          hint="Error boundaries · retry logic"
-          icon={<Server className="h-4 w-4 text-accent" />}
+          label="Faster deployments"
+          value={<>+<Counter to={30} />%</>}
+          hint="Automated, gated CI/CD"
+          icon={<GitBranch className="h-4 w-4 text-accent" />}
         />
 
         {/* i18n */}
@@ -176,14 +176,14 @@ function HeroPanel({ reduce }: { reduce: boolean }) {
         >
           <div>
             <div className="flex items-center gap-2 text-xs font-medium text-muted">
-              <Globe className="h-4 w-4 text-accent" /> Global reach
+              <Cloud className="h-4 w-4 text-accent" /> Multi-cloud
             </div>
             <div className="mt-2 text-2xl font-semibold tracking-tight text-foreground">
-              <Counter to={5} />+ <span className="text-base font-normal text-muted">language markets</span>
+              <Counter to={3} /> clouds <span className="text-base font-normal text-muted">as code</span>
             </div>
           </div>
           <div className="flex flex-wrap justify-end gap-1.5">
-            {["EN", "AR", "RTL", "i18n"].map((t) => (
+            {["AWS", "Azure", "GCP", "IaC"].map((t) => (
               <span
                 key={t}
                 className="rounded-md border border-border bg-background/60 px-2 py-1 font-mono text-[11px] text-muted"
@@ -211,7 +211,7 @@ function HeroPanel({ reduce }: { reduce: boolean }) {
             </span>
           </div>
           <div className="flex flex-wrap gap-2">
-            {[...techEcosystem.Frontend.slice(0, 4), ...techEcosystem.Backend.slice(0, 3)].map(
+            {[...techEcosystem.Containers.slice(0, 4), ...techEcosystem.Security.slice(0, 3)].map(
               (t) => (
                 <span
                   key={t}
@@ -285,9 +285,9 @@ function Gauge100({ reduce }: { reduce: boolean }) {
       </svg>
       <div className="absolute inset-0 flex flex-col items-center justify-center">
         <span className="text-3xl font-semibold tracking-tight text-foreground">
-          <Counter to={100} />
+          <Counter to={99} />.99
         </span>
-        <span className="text-[11px] text-subtle">/ 100</span>
+        <span className="text-[11px] text-subtle">% uptime</span>
       </div>
     </div>
   );

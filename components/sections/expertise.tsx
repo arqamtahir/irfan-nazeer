@@ -4,12 +4,12 @@ import * as React from "react";
 import {
   Boxes,
   Cloud,
-  Cpu,
-  Gauge,
-  Globe2,
-  LayoutGrid,
-  Search,
-  Server,
+  GitBranch,
+  Eye,
+  ScrollText,
+  ShieldCheck,
+  Siren,
+  Container,
 } from "lucide-react";
 import { Section, SectionHeader } from "@/components/ui/section";
 import { StaggerGroup, StaggerItem } from "@/components/motion";
@@ -17,14 +17,14 @@ import { expertise } from "@/lib/resume";
 import { cn } from "@/lib/utils";
 
 const meta: Record<string, { icon: React.ReactNode; span: string; featured?: boolean }> = {
-  "Frontend Engineering": { icon: <LayoutGrid />, span: "md:col-span-2 md:row-span-2", featured: true },
-  "Backend Engineering": { icon: <Server />, span: "md:col-span-2" },
-  "Cloud & DevOps": { icon: <Cloud />, span: "md:col-span-1" },
-  "AI Integrations": { icon: <Cpu />, span: "md:col-span-1" },
-  "Performance Optimization": { icon: <Gauge />, span: "md:col-span-2" },
-  "SEO Engineering": { icon: <Search />, span: "md:col-span-1" },
-  Architecture: { icon: <Boxes />, span: "md:col-span-1" },
-  Internationalization: { icon: <Globe2 />, span: "md:col-span-2" },
+  "Security Automation": { icon: <ShieldCheck />, span: "md:col-span-2 md:row-span-2", featured: true },
+  "CI/CD Engineering": { icon: <GitBranch />, span: "md:col-span-2" },
+  "Cloud Architecture": { icon: <Cloud />, span: "md:col-span-1" },
+  "Containers & Kubernetes": { icon: <Container />, span: "md:col-span-1" },
+  "Infrastructure as Code": { icon: <Boxes />, span: "md:col-span-2" },
+  Observability: { icon: <Eye />, span: "md:col-span-1" },
+  "Compliance & Governance": { icon: <ScrollText />, span: "md:col-span-1" },
+  "Incident Response": { icon: <Siren />, span: "md:col-span-2" },
 };
 
 export function Expertise() {
@@ -33,8 +33,8 @@ export function Expertise() {
       <div className="container-page">
         <SectionHeader
           eyebrow="Expertise"
-          title="A full-stack toolkit for building products end to end"
-          description="From pixel-perfect interfaces to resilient backends, cloud infrastructure, and the performance work that makes it all feel instant."
+          title="A DevSecOps toolkit for shipping securely at scale"
+          description="From security automation and CI/CD to multi-cloud architecture, Kubernetes, and the observability that keeps it all reliable."
         />
 
         <StaggerGroup className="mt-12 grid auto-rows-[minmax(11rem,auto)] grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-4">

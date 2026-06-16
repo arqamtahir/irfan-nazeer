@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { profile } from "./resume";
 
 export const OG_SIZE = { width: 1200, height: 630 };
 export const OG_CONTENT_TYPE = "image/png";
@@ -29,7 +30,7 @@ export function renderOg({
           justifyContent: "space-between",
           padding: "72px 80px",
           background:
-            "linear-gradient(135deg, #0b0d10 0%, #11151b 55%, #0b0d10 100%)",
+            "linear-gradient(135deg, #0c0a14 0%, #151124 55%, #0c0a14 100%)",
           color: "#f5f7fa",
           fontFamily: "sans-serif",
         }}
@@ -43,7 +44,7 @@ export function renderOg({
             width: 520,
             height: 520,
             borderRadius: 9999,
-            background: "rgba(99,102,241,0.22)",
+            background: "rgba(139,92,246,0.26)",
             filter: "blur(120px)",
           }}
         />
@@ -54,7 +55,7 @@ export function renderOg({
               width: 14,
               height: 14,
               borderRadius: 9999,
-              background: "#818cf8",
+              background: "#a78bfa",
             }}
           />
           <span
@@ -115,8 +116,8 @@ export function renderOg({
             color: "#cdd4de",
           }}
         >
-          <span style={{ fontWeight: 600, color: "#f5f7fa" }}>Arqam Tahir</span>
-          <span>Senior Software Engineer · Full Stack</span>
+          <span style={{ fontWeight: 600, color: "#f5f7fa" }}>{profile.name}</span>
+          <span>Senior DevSecOps Engineer · Cloud Architect</span>
         </div>
       </div>
     ),
