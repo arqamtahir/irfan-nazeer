@@ -6,65 +6,66 @@
    ============================================================ */
 
 :root {
-  /* Surfaces — premium violet-tinted neutrals */
-  --background: oklch(0.985 0.003 292);
+  /* Surfaces — crisp, cool indigo-tinted whites */
+  --background: oklch(0.99 0.004 276);
   --surface: oklch(1 0 0);
-  --surface-muted: oklch(0.972 0.005 292);
+  --surface-muted: oklch(0.974 0.006 276);
   --elevated: oklch(1 0 0);
 
   /* Text */
-  --foreground: oklch(0.18 0.014 292);
-  --muted: oklch(0.52 0.016 292);
-  --subtle: oklch(0.54 0.013 292);
+  --foreground: oklch(0.21 0.03 276);
+  --muted: oklch(0.5 0.022 276);
+  --subtle: oklch(0.56 0.018 276);
 
   /* Lines */
-  --border: oklch(0.92 0.006 292);
-  --border-strong: oklch(0.86 0.009 292);
+  --border: oklch(0.918 0.008 276);
+  --border-strong: oklch(0.85 0.013 276);
 
-  /* Brand — premium security violet / indigo */
-  --accent: oklch(0.53 0.2 293);
+  /* Brand — premium security indigo / violet */
+  --accent: oklch(0.5 0.22 276);
   --accent-fg: oklch(0.99 0 0);
-  --accent-soft: oklch(0.95 0.045 293);
+  --accent-soft: oklch(0.95 0.05 276);
 
   /* Syntax — theme-aware code accents */
-  --syntax-keyword: oklch(0.53 0.2 293);
+  --syntax-keyword: oklch(0.5 0.22 276);
   --syntax-string: oklch(0.52 0.13 150);
   --syntax-type: oklch(0.55 0.15 230);
   --syntax-number: oklch(0.58 0.16 55);
-  --syntax-comment: oklch(0.62 0.012 292);
+  --syntax-comment: oklch(0.62 0.014 276);
 
   /* Utility */
-  --ring: oklch(0.53 0.2 293);
-  --shadow-color: 292 35% 18%;
+  --ring: oklch(0.5 0.22 276);
+  --shadow-color: 276 40% 16%;
 
   --radius: 0.875rem;
 }
 
 .dark {
-  --background: oklch(0.155 0.014 292);
-  --surface: oklch(0.19 0.017 292);
-  --surface-muted: oklch(0.225 0.019 292);
-  --elevated: oklch(0.235 0.021 292);
+  /* Deeper, richer indigo-black with more presence */
+  --background: oklch(0.14 0.02 276);
+  --surface: oklch(0.185 0.025 276);
+  --surface-muted: oklch(0.225 0.028 276);
+  --elevated: oklch(0.25 0.032 276);
 
-  --foreground: oklch(0.97 0.006 292);
-  --muted: oklch(0.74 0.015 292);
-  --subtle: oklch(0.64 0.015 292);
+  --foreground: oklch(0.975 0.008 276);
+  --muted: oklch(0.76 0.02 276);
+  --subtle: oklch(0.65 0.02 276);
 
-  --border: oklch(0.275 0.018 292);
-  --border-strong: oklch(0.34 0.024 292);
+  --border: oklch(0.295 0.026 276);
+  --border-strong: oklch(0.37 0.034 276);
 
-  --accent: oklch(0.68 0.18 293);
-  --accent-fg: oklch(0.17 0.02 293);
-  --accent-soft: oklch(0.3 0.1 293);
+  --accent: oklch(0.71 0.19 276);
+  --accent-fg: oklch(0.15 0.03 276);
+  --accent-soft: oklch(0.34 0.13 276);
 
-  --ring: oklch(0.68 0.18 293);
-  --shadow-color: 292 60% 3%;
+  --ring: oklch(0.71 0.19 276);
+  --shadow-color: 276 70% 2%;
 
-  --syntax-keyword: oklch(0.76 0.16 293);
+  --syntax-keyword: oklch(0.78 0.16 276);
   --syntax-string: oklch(0.78 0.15 150);
   --syntax-type: oklch(0.74 0.13 230);
   --syntax-number: oklch(0.78 0.14 55);
-  --syntax-comment: oklch(0.6 0.014 292);
+  --syntax-comment: oklch(0.6 0.018 276);
 }
 
 @theme inline {
@@ -148,6 +149,16 @@
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
+  }
+  /* Dark mode: subtle premium ambient glow anchored to the top of the page. */
+  .dark body {
+    background-image: radial-gradient(
+      55rem 32rem at 50% -8%,
+      color-mix(in oklch, var(--color-accent), transparent 86%),
+      transparent 62%
+    );
+    background-repeat: no-repeat;
+    background-attachment: fixed;
   }
   ::selection {
     background: var(--color-accent);
