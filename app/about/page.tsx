@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { Reveal } from "@/components/motion";
@@ -13,9 +14,9 @@ import {
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = pageMetadata({
-  title: "About",
+  title: "About Irfan Nazeer",
   description:
-    "Irfan Nazeer - a DevSecOps engineer who builds security into the SDLC, automates infrastructure, and architects resilient multi-cloud systems. Philosophy, working style, and journey.",
+    "Irfan Nazeer is a Senior DevSecOps Engineer who builds security into the SDLC, automates infrastructure, and architects resilient multi-cloud systems on AWS, Azure, and GCP. Philosophy, working style, and career journey.",
   keywords: [
     "DevSecOps engineer",
     "cloud architect",
@@ -45,10 +46,11 @@ export default function AboutPage() {
             - not bolted on.
           </h1>
           <p className="mt-7 max-w-xl text-lg leading-relaxed text-muted">
-            I&apos;m Irfan - a senior DevSecOps engineer specializing in security
-            automation, multi-cloud architecture, and Kubernetes. I care about the
-            things teams feel: fast, safe deployments, resilient infrastructure,
-            and the kind of automation that makes the secure path the easy path.
+            I&apos;m <strong className="font-medium text-foreground">Irfan Nazeer</strong> — a
+            Senior DevSecOps Engineer specializing in security automation,
+            multi-cloud architecture, and Kubernetes. I care about the things teams
+            feel: fast, safe deployments, resilient infrastructure, and the kind of
+            automation that makes the secure path the easy path.
           </p>
 
           {/* Primary actions */}
@@ -117,7 +119,7 @@ export default function AboutPage() {
               className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-accent/10 blur-3xl"
             />
             <div className="grid items-center gap-8 md:grid-cols-[1.1fr_0.9fr] md:gap-12">
-              <figure className="px-7 pt-12 md:py-16 md:pl-14 md:pr-0">
+              <figure className="px-7 pt-12 md:py-32 md:pl-14 md:pr-0">
                 <p className="text-xs font-medium uppercase tracking-[0.18em] text-subtle">
                   The person behind the work
                 </p>
@@ -131,30 +133,21 @@ export default function AboutPage() {
                 </figcaption>
               </figure>
 
-              {/* Abstract terminal panel in place of a portrait */}
-              <div className="relative h-72 w-full self-stretch p-7 md:h-auto md:py-16 md:pr-14">
+              {/* Portrait — Irfan Nazeer */}
+              <div className="relative h-80 w-full self-stretch md:h-auto">
                 <div
                   aria-hidden
                   className="pointer-events-none absolute inset-x-10 bottom-8 top-12 rounded-full bg-accent/10 blur-3xl"
                 />
-                <div className="relative h-full overflow-hidden rounded-2xl border border-border bg-background/70 font-mono text-[13px] leading-relaxed shadow-soft backdrop-blur">
-                  <div className="flex items-center gap-1.5 border-b border-border px-4 py-3">
-                    <span className="h-2.5 w-2.5 rounded-full bg-border-strong" />
-                    <span className="h-2.5 w-2.5 rounded-full bg-border-strong" />
-                    <span className="h-2.5 w-2.5 rounded-full bg-border-strong" />
-                    <span className="ml-2 text-[11px] text-subtle">pipeline · secure-deploy</span>
-                  </div>
-                  <div className="space-y-1.5 px-4 py-4 text-muted">
-                    <div><span className="text-accent">$</span> terraform apply <span className="text-subtle"># multi-cloud</span></div>
-                    <div className="text-subtle">✓ infrastructure converged · 0 drift</div>
-                    <div><span className="text-accent">$</span> snyk test &amp;&amp; zap-scan</div>
-                    <div className="text-subtle">✓ 0 critical · 0 high vulnerabilities</div>
-                    <div><span className="text-accent">$</span> kubectl auth can-i --list</div>
-                    <div className="text-subtle">✓ RBAC least-privilege enforced</div>
-                    <div><span className="text-accent">$</span> deploy --env prod</div>
-                    <div className="text-foreground">✓ rollout complete · uptime 99.99%</div>
-                    <div className="text-accent">_</div>
-                  </div>
+                <div className="relative h-full min-h-[20rem] w-full overflow-hidden md:[mask-image:linear-gradient(to_right,transparent,rgba(0,0,0,0.65)_16%,#000_40%)] md:[-webkit-mask-image:linear-gradient(to_right,transparent,rgba(0,0,0,0.65)_16%,#000_40%)]">
+                  <Image
+                    src="/images/irfan-nazeer.png"
+                    alt="Irfan Nazeer — Senior DevSecOps Engineer & Cloud Architect"
+                    fill
+                    priority
+                    sizes="(max-width: 768px) 90vw, 45vw"
+                    className="object-cover object-top"
+                  />
                 </div>
               </div>
             </div>

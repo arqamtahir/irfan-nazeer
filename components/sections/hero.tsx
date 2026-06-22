@@ -44,6 +44,9 @@ export function Hero() {
           <h1
             className="mt-6 text-balance text-5xl font-semibold leading-[1.04] tracking-tight text-foreground md:text-6xl lg:text-[4.1rem]"
           >
+            <span className="mb-3 block text-sm font-semibold uppercase tracking-[0.22em] text-accent md:text-base">
+              Irfan Nazeer
+            </span>
             Security engineered into everything you{" "}
             <span className="relative whitespace-nowrap text-accent">
               ship
@@ -66,6 +69,7 @@ export function Hero() {
           </h1>
 
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-muted">
+            <strong className="font-medium text-foreground">Irfan Nazeer</strong> —{" "}
             {profile.subtagline}
           </p>
 

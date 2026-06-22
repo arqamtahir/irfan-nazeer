@@ -18,10 +18,18 @@ export function personJsonLd() {
     "@context": "https://schema.org",
     "@type": "Person",
     name: profile.name,
+    alternateName: "irfannazeer",
     url: siteUrl,
     email: profile.links.email,
     jobTitle: profile.titles[0],
     description: profile.summary,
+    image: {
+      "@type": "ImageObject",
+      url: `${siteUrl}/images/irfan-nazeer.png`,
+      width: 1254,
+      height: 1254,
+      caption: "Irfan Nazeer - Senior DevSecOps Engineer & Cloud Architect",
+    },
     sameAs: [profile.links.github, profile.links.linkedin],
     knowsAbout: [
       "DevSecOps",
